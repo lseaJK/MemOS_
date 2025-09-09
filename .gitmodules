@@ -1,0 +1,3 @@
+[submodule "MemOS-main"]
+	path = MemOS-main
+	url = git@github.com:MemTensor/MemOS.git
